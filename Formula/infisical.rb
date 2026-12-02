@@ -5,12 +5,12 @@
 class Infisical < Formula
   desc "The official Infisical CLI"
   homepage "https://infisical.com"
-  version "0.45.16"
+  version "0.45.17"
   depends_on :macos
 
   on_intel do
-    url "https://github.com/Infisical/cli/releases/download/v0.45.16/cli_0.45.16_darwin_amd64.tar.gz"
-    sha256 "b1ef2409b0f0497019683dd4c1b61962ac8ae3a7ff0363c6a829c176dd3575ae"
+    url "https://github.com/Infisical/cli/releases/download/v0.45.17/cli_0.45.17_darwin_amd64.tar.gz"
+    sha256 "3133645b116170abbcd351205d97b469a9bea1c55765e443fdd6a6e902fac13d"
 
     def install
       bin.install "infisical"
@@ -21,8 +21,8 @@ class Infisical < Formula
     end
   end
   on_arm do
-    url "https://github.com/Infisical/cli/releases/download/v0.45.16/cli_0.45.16_darwin_arm64.tar.gz"
-    sha256 "c597a9a797c34c2e0d426a4207ae1f8e40535ddaf5eb151363747842132ebf87"
+    url "https://github.com/Infisical/cli/releases/download/v0.45.17/cli_0.45.17_darwin_arm64.tar.gz"
+    sha256 "5e1da80ee0beba524e572c1da39ad4284266a677b94e0fc64d0eeded1c90354d"
 
     def install
       bin.install "infisical"
